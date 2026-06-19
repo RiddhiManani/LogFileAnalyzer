@@ -1,0 +1,46 @@
+============================================================
+  CYBER SECURITY ANALYSIS — SUMMARY REPORT
+  Generated: 2026-06-19 18:52:16
+============================================================
+
+  Total Logs Analyzed  : 266
+  Unique IP Addresses  : 23
+  Failed Login Attempts: 136
+  Suspicious IPs       : 18
+  Threat Events        : 76
+  Overall Risk Score   : 24.3/100
+
+------------------------------------------------------------
+  TOP THREATS
+------------------------------------------------------------
+  [High    ]  10.0.0.45         Command Injection          Score: 54.0
+  [High    ]  10.0.0.45         Command Injection          Score: 54.0
+  [Medium  ]  185.220.101.45    Brute Force                Score: 40.0
+  [Medium  ]  45.33.32.156      Brute Force                Score: 40.0
+  [Medium  ]  185.220.101.45    Brute Force                Score: 40.0
+  [Medium  ]  45.33.32.156      Brute Force                Score: 40.0
+  [Medium  ]  172.16.0.22       SQL Injection              Score: 36.0
+  [Medium  ]  61.177.173.18     Command Injection          Score: 36.0
+  [Medium  ]  104.131.0.69      Command Injection          Score: 36.0
+  [Medium  ]  209.58.144.90     Command Injection          Score: 36.0
+  [Medium  ]  172.16.0.22       SQL Injection              Score: 36.0
+  [Medium  ]  61.177.173.18     Command Injection          Score: 36.0
+  [Medium  ]  104.131.0.69      Command Injection          Score: 36.0
+  [Medium  ]  209.58.144.90     Command Injection          Score: 36.0
+  [Medium  ]  10.0.5.50         Brute Force                Score: 31.0
+
+------------------------------------------------------------
+  RECOMMENDATIONS
+------------------------------------------------------------
+  1. Implement account lockout policies (e.g., lock after 5 failed attempts) and enable MFA.
+  2. Audit all database queries and enforce parameterised query usage throughout the application.
+  3. Apply strict Content Security Policy (CSP) headers and sanitise all user-supplied input.
+  4. Validate and canonicalise file paths; restrict file-access operations to allowed directories.
+  5. Configure WAF rules to block known scanner/attack tool user-agent strings.
+  6. Deploy a honeypot and block IPs that trigger excessive 404/403 errors via your firewall.
+  7. Remove or restrict access to sensitive admin paths; use obscurity and IP allowlisting.
+  8. Ensure all software dependencies are patched and up to date.
+  9. Review firewall rules and restrict inbound access to the minimum required ports.
+  10. Enable centralised SIEM log collection for real-time alerting.
+
+============================================================

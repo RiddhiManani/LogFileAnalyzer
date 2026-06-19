@@ -1,0 +1,47 @@
+Jun 10 08:00:01 server sshd[1234]: Accepted password for ubuntu from 192.168.1.5 port 54321 ssh2
+Jun 10 08:05:00 server sshd[1235]: Failed password for root from 45.33.32.156 port 41234 ssh2
+Jun 10 08:05:01 server sshd[1235]: Failed password for root from 45.33.32.156 port 41235 ssh2
+Jun 10 08:05:02 server sshd[1235]: Failed password for root from 45.33.32.156 port 41236 ssh2
+Jun 10 08:05:03 server sshd[1235]: Failed password for root from 45.33.32.156 port 41237 ssh2
+Jun 10 08:05:04 server sshd[1235]: Failed password for root from 45.33.32.156 port 41238 ssh2
+Jun 10 08:05:05 server sshd[1235]: Failed password for admin from 45.33.32.156 port 41239 ssh2
+Jun 10 08:05:06 server sshd[1235]: Failed password for admin from 45.33.32.156 port 41240 ssh2
+Jun 10 08:05:07 server sshd[1235]: Failed password for user from 45.33.32.156 port 41241 ssh2
+Jun 10 08:05:08 server sshd[1235]: Failed password for test from 45.33.32.156 port 41242 ssh2
+Jun 10 08:05:09 server sshd[1235]: Failed password for ubuntu from 45.33.32.156 port 41243 ssh2
+Jun 10 08:05:10 server sshd[1235]: Failed password for pi from 45.33.32.156 port 41244 ssh2
+Jun 10 08:05:11 server sshd[1235]: Failed password for deploy from 45.33.32.156 port 41245 ssh2
+Jun 10 08:10:00 server sshd[2000]: Invalid user oracle from 185.220.101.45 port 55001
+Jun 10 08:10:01 server sshd[2001]: Invalid user postgres from 185.220.101.45 port 55002
+Jun 10 08:10:02 server sshd[2002]: Invalid user mysql from 185.220.101.45 port 55003
+Jun 10 08:10:03 server sshd[2003]: Invalid user hadoop from 185.220.101.45 port 55004
+Jun 10 08:10:04 server sshd[2004]: Invalid user tomcat from 185.220.101.45 port 55005
+Jun 10 08:10:05 server sshd[2005]: Invalid user www-data from 185.220.101.45 port 55006
+Jun 10 08:10:06 server sshd[2006]: Invalid user ftp from 185.220.101.45 port 55007
+Jun 10 08:10:07 server sshd[2007]: Invalid user git from 185.220.101.45 port 55008
+Jun 10 08:10:08 server sshd[2008]: Failed password for invalid user oracle from 185.220.101.45 port 55009 ssh2
+Jun 10 08:10:09 server sshd[2009]: Failed password for invalid user postgres from 185.220.101.45 port 55010 ssh2
+Jun 10 08:15:00 server sshd[3000]: Received disconnect from 203.0.113.77 port 60001:11: Bye Bye
+Jun 10 08:20:00 server sshd[3100]: Failed password for root from 91.108.4.200 port 34567 ssh2
+Jun 10 08:20:02 server sshd[3101]: Failed password for root from 91.108.4.200 port 34568 ssh2
+Jun 10 08:20:04 server sshd[3102]: Failed password for root from 91.108.4.200 port 34569 ssh2
+Jun 10 08:20:06 server sshd[3103]: Failed password for root from 91.108.4.200 port 34570 ssh2
+Jun 10 08:20:08 server sshd[3104]: Failed password for root from 91.108.4.200 port 34571 ssh2
+Jun 10 09:00:00 server sshd[4000]: Accepted publickey for deploy from 10.0.0.10 port 22222 ssh2
+Jun 10 09:05:00 server sshd[4100]: Connection closed by 10.0.0.10 port 22222
+Jun 10 09:30:00 server sshd[5000]: Failed password for root from 198.51.100.9 port 12345 ssh2
+Jun 10 09:30:03 server sshd[5001]: Failed password for root from 198.51.100.9 port 12346 ssh2
+Jun 10 09:30:06 server sshd[5002]: Failed password for root from 198.51.100.9 port 12347 ssh2
+Jun 10 10:00:00 server sshd[6000]: Accepted password for ubuntu from 192.168.1.100 port 45678 ssh2
+Jun 10 10:30:00 server sshd[6100]: Failed password for invalid user nagios from 77.88.55.66 port 23456 ssh2
+Jun 10 10:30:02 server sshd[6101]: Failed password for invalid user zabbix from 77.88.55.66 port 23457 ssh2
+Jun 10 10:30:04 server sshd[6102]: Failed password for invalid user icinga from 77.88.55.66 port 23458 ssh2
+Jun 10 11:00:00 server sshd[7000]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.16.0.22 user=root
+Jun 10 11:00:02 server sshd[7001]: Failed password for root from 172.16.0.22 port 33333 ssh2
+Jun 10 11:00:04 server sshd[7002]: Failed password for root from 172.16.0.22 port 33334 ssh2
+Jun 10 11:00:06 server sshd[7003]: Failed password for root from 172.16.0.22 port 33335 ssh2
+Jun 10 11:00:08 server sshd[7004]: Failed password for root from 172.16.0.22 port 33336 ssh2
+Jun 10 11:00:10 server sshd[7005]: Failed password for root from 172.16.0.22 port 33337 ssh2
+Jun 10 11:00:12 server sshd[7006]: Accepted password for root from 172.16.0.22 port 33338 ssh2
+Jun 10 12:00:00 server sshd[8000]: Disconnecting invalid user test 10.10.10.200 port 44444: Too many authentication failures
+Jun 10 12:30:00 server sshd[9000]: Failed password for root from 104.131.0.69 port 11111 ssh2
